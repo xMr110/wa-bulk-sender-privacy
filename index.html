@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — WhatsApp Bulk Sender</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f5f5f5; color: #333; line-height: 1.7; }
+.container { max-width: 720px; margin: 40px auto; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+h1 { color: #075e54; font-size: 24px; margin-bottom: 8px; }
+.subtitle { color: #888; font-size: 14px; margin-bottom: 30px; }
+h2 { color: #128c7e; font-size: 18px; margin-top: 28px; margin-bottom: 10px; }
+p, li { font-size: 15px; margin-bottom: 10px; }
+ul { padding-left: 24px; margin-bottom: 16px; }
+.highlight { background: #e8f5e9; padding: 12px 16px; border-radius: 6px; border-left: 4px solid #128c7e; margin: 16px 0; }
+.footer { text-align: center; color: #888; font-size: 13px; margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">WhatsApp Bulk Sender — Chrome Extension<br>Last updated: March 31, 2026</p>
+
+<div class="highlight">
+<strong>Summary:</strong> This extension stores all data locally on your device. We do not collect, transmit, or share any of your data. No external servers are contacted.
+</div>
+
+<h2>1. Introduction</h2>
+<p>WhatsApp Bulk Sender ("the Extension") is a Chrome browser extension developed by Danial Abbas that helps users send personalized messages through WhatsApp Web. This privacy policy explains how the Extension handles user data.</p>
+
+<h2>2. Data Collection</h2>
+<p><strong>We do not collect any personal data.</strong> The Extension does not send any information to external servers, analytics services, or third parties.</p>
+
+<h2>3. Data Storage</h2>
+<p>All data created and used by the Extension is stored <strong>locally on your device</strong> using Chrome's built-in storage API (<code>chrome.storage.local</code>). This includes:</p>
+<ul>
+<li><strong>Contact groups</strong> — names and phone numbers imported from CSV files</li>
+<li><strong>Message templates</strong> — message text and variable configurations you create</li>
+<li><strong>Images</strong> — images you attach to messages (stored as base64 locally)</li>
+<li><strong>Campaign history</strong> — logs of sent/failed messages</li>
+<li><strong>Settings</strong> — your delay preferences, batch configuration, and language choice</li>
+<li><strong>License key</strong> — your activation key and device identifier</li>
+</ul>
+<p>This data never leaves your browser. It is not transmitted to any server.</p>
+
+<h2>4. Permissions Explained</h2>
+<p>The Extension requests the following Chrome permissions, each used solely for its stated purpose:</p>
+<ul>
+<li><strong>storage / unlimitedStorage</strong> — Store contact groups, templates, images, and campaign data locally on your device</li>
+<li><strong>tabs</strong> — Navigate the WhatsApp Web tab to each contact's chat URL during message sending</li>
+<li><strong>alarms</strong> — Schedule configurable delays between messages and maintain the background service worker</li>
+<li><strong>scripting</strong> — Inject content scripts into WhatsApp Web to automate message composition and sending</li>
+<li><strong>activeTab</strong> — Focus the WhatsApp Web tab during active message sending campaigns</li>
+<li><strong>clipboardWrite / clipboardRead</strong> — Paste images into WhatsApp Web chats to send images with captions</li>
+<li><strong>host_permissions (web.whatsapp.com)</strong> — Access the WhatsApp Web page DOM to detect chat elements, type messages, and attach files</li>
+</ul>
+
+<h2>5. WhatsApp Web Interaction</h2>
+<p>The Extension interacts with <code>web.whatsapp.com</code> by simulating user actions in the browser (clicking buttons, typing text, pasting images). It does not:</p>
+<ul>
+<li>Access the WhatsApp API or any unofficial API</li>
+<li>Read your existing WhatsApp messages or conversations</li>
+<li>Access your WhatsApp contacts list</li>
+<li>Intercept or modify incoming messages</li>
+<li>Store your WhatsApp session credentials</li>
+</ul>
+<p>The Extension only interacts with chats that you explicitly configure it to send messages to.</p>
+
+<h2>6. Third-Party Services</h2>
+<p>The Extension does not use any third-party services, analytics tools, tracking pixels, or external APIs. All functionality is self-contained within the browser extension.</p>
+
+<h2>7. Data Sharing</h2>
+<p>We do not sell, trade, rent, or share any user data with any third party. Since all data is stored locally and never transmitted, there is no data to share.</p>
+
+<h2>8. Data Deletion</h2>
+<p>You can delete all Extension data at any time by:</p>
+<ul>
+<li>Using the "Clear Old Campaigns" button in the Extension's Settings tab</li>
+<li>Using the "Export All Data" feature to back up, then uninstalling the Extension</li>
+<li>Removing the Extension from Chrome (all local storage is deleted automatically)</li>
+</ul>
+
+<h2>9. Children's Privacy</h2>
+<p>This Extension is not directed at children under 13 years of age. We do not knowingly collect any information from children.</p>
+
+<h2>10. Changes to This Policy</h2>
+<p>We may update this privacy policy from time to time. Any changes will be reflected by updating the "Last updated" date at the top of this page.</p>
+
+<h2>11. Contact</h2>
+<p>If you have questions about this privacy policy, contact:</p>
+<p><strong>Danial Abbas</strong><br>
+Email: <em>danialabbas646@gmail.com</em></p>
+
+<div class="footer">
+<p>&copy; 2026 Danial Abbas. All rights reserved.</p>
+</div>
+
+</div>
+</body>
+</html>
